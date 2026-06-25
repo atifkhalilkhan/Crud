@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "232282217314",
+    "project_id": "homedbconnection",
+    "storage_bucket": "homedbconnection.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:232282217314:android:acdec2882d3e55c724ea3b",
+        "android_client_info": {
+          "package_name": "com.example.fluttermyapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARyqUx3RrpKLizMTuQuDRPHnPO11AVf34"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
